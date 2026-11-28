@@ -91,6 +91,20 @@
       "sha256": "f33cf5bd16b241e955e9c51cadb6c6b3e10e9e60230fe199c6b6714486de5fc9",
       "width": 1336,
       "height": 168
+    },
+    {
+      "path": "demo/crispawn-demo-en.gif",
+      "bytes": 240575,
+      "sha256": "c5bc5d1302b060ad9f5c3da3bed69050240506d4d3c412fa9c671a3816596fcf",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "path": "demo/crispawn-demo-ja.gif",
+      "bytes": 238486,
+      "sha256": "f68d7e8292a9d8d635b3d22d3f8f9c52cf9ef2c7b2e52ad646d86533afe192ad",
+      "width": 960,
+      "height": 540
     }
   ]
 }

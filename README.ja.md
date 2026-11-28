@@ -16,7 +16,7 @@ Linuxなどの第三者部品はそれぞれのライセンスを維持します
 
 ## 動作デモ
 
-![CRISPAWNの日本語UIによるディスクコピー](https://github.com/bunbun-digital/crispawn/releases/download/v0.1.0-alpha.3/crispawn-demo-ja.gif)
+![CRISPAWNの日本語UIによるディスクコピー](examples/crispawn/assets/crispawn/demo/crispawn-demo-ja.gif)
 
 [English demo](README.md#demo)
 

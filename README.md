@@ -21,7 +21,7 @@ Third-party components keep their own licenses; the ISO is a mixed-license distr
 
 ## Demo
 
-![CRISPAWN copying a disk with the English UI](https://github.com/bunbun-digital/crispawn/releases/download/v0.1.0-alpha.3/crispawn-demo-en.gif)
+![CRISPAWN copying a disk with the English UI](examples/crispawn/assets/crispawn/demo/crispawn-demo-en.gif)
 
 [日本語デモ](README.ja.md)
 
